@@ -2,6 +2,7 @@
 
 ##About
 DroidOscillo is an opensource USB oscilloscope compatible with Android smartphones and tablets. It can be operated intuitively by touch operation with a special application. Although it is compact, it has 80 Msps maximum bandwidth 16 MHz and has the necessary and sufficient performance. It is convenient because you can observe the signal as soon as one is put in your desk drawer.
+![DroidOscillo with smartphone](https://github.com/aroerina/DroidOscillo-Photos/blob/master/DSC03146.jpg)
 
 ## Android host application
 ![qr code](https://github.com/aroerina/DroidOscillo-Photos/blob/master/host_app_qr_code.png)  
