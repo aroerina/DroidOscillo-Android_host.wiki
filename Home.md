@@ -9,19 +9,19 @@ DroidOscillo is an open source USB oscilloscope for Android smartphones and tabl
 [PlayStore page](https://play.google.com/store/apps/details?id=jp.limepulse.USBOscilloscopeHost)
 
 ## Specs
-Input impedance:1M Ohm || 15pF
-Bandwidth:(It depends on the input range)
-5V,200mV/div - 16MHz
-2V,100mV/div - 10MHz
-1V,50mV/div - 6MHz
-500mV,20mV,10mV,5mV/div - 5MHz
-Maximum sampling rate: 80Msps
-Maximum input range: 40Vpp(at 1x probe)
-Vertical error(max):+-5%
-Vertical resolution:5V/div ~ 5mV/div
-Horizontal resolution:1sec/div ~ 25nsec/div
-Trigger mode: Up and down trigger
-Maximum power consume:1.4W (280mA)
+Input impedance:1M Ohm || 15pF  
+Bandwidth:(It depends on the input range)  
+5V,200mV/div - 16MHz  
+2V,100mV/div - 10MHz  
+1V,50mV/div - 6MHz  
+500mV,20mV,10mV,5mV/div - 5MHz  
+Maximum sampling rate: 80Msps  
+Maximum input range: 40Vpp(at 1x probe)  
+Vertical error(max):+-5%  
+Vertical resolution:5V/div ~ 5mV/div  
+Horizontal resolution:1sec/div ~ 25nsec/div  
+Trigger mode: Up and down trigger  
+Maximum power consume:1.4W (280mA)  
 
 
 ## Repositories
