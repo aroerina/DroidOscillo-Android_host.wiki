@@ -6,7 +6,8 @@ DroidOscillo is an opensource USB oscilloscope compatible with Android smartphon
 [Schematic(.pdf file)](https://github.com/aroerina/DroidOscillo-Photos/blob/master/Schematic.pdf)
 
 ## Android host application
-PlayStore page(https://play.google.com/store/apps/details?id=jp.limepulse.USBOscilloscopeHost)
+![qr code](https://github.com/aroerina/DroidOscillo-Photos/blob/master/host_app_qr_code.png)  
+[PlayStore page](https://play.google.com/store/apps/details?id=jp.limepulse.USBOscilloscopeHost)
 
 ## Repositories
 [Firmware (LPCXpresso)](https://github.com/aroerina/DroidOscillo-Firmaware)  
