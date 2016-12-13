@@ -22,7 +22,8 @@ Vertical resolution:5V/div ~ 5mV/div
 Horizontal resolution:1sec/div ~ 25nsec/div  
 Trigger mode: Up and down trigger  
 Maximum power consume:1.4W (280mA)  
-
+USB Version:2.0  
+Size:width 90mm(3.5in) height 44mm(1.7in) thickness 23mm(0.9in) weight 45g(1.58oz)
 
 ## Repositories
 [Schematic(.pdf file)](https://github.com/aroerina/DroidOscillo-Photos/blob/master/Schematic.pdf)  
