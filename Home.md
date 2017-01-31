@@ -1,4 +1,4 @@
-![droidoscillo photo](https://github.com/aroerina/DroidOscillo-Photos/blob/master/DroidOscillo_photo.JPG)Welcome to the DroidOscillo wiki!
+![droidoscillo photo](https://github.com/aroerina/DroidOscillo-Photos/blob/master/DroidOscillo_photo.JPG)Welcome to the DroidOscillo wiki!  
 ここは英語のページです[日本語のページはこちら](https://github.com/aroerina/DroidOscillo-Firmaware/wiki)
 
 ##About
